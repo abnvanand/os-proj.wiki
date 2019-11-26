@@ -1,5 +1,3 @@
-# GOOGLE FILE SYSTEM
-
 ## OVERVIEW :
 Google File System is divided into three parts : 
 
